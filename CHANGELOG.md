@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.8.4](https://github.com/morhaf-ko/spectater/compare/spectater-v0.8.3...spectater-v0.8.4) (2026-12-13)
+
+
+### Bug Fixes
+
+* add next_step to CLI JSON error results ([#49](https://github.com/morhaf-ko/spectater/issues/49)) ([8282d19](https://github.com/morhaf-ko/spectater/commit/8282d1955f4a76eea245ef8daa3fdd17e413eeda))
+* **deps:** override cross-spawn to 7.1.2 ([#50](https://github.com/morhaf-ko/spectater/issues/50)) ([4fb04f8](https://github.com/morhaf-ko/spectater/commit/4fb04f8a5ea35fbd96a61279440426d02af03f2d))
+
 ## [0.8.3](https://github.com/morhaf-ko/spectater/compare/spectater-v0.8.2...spectater-v0.8.3) (2026-11-17)
 
 
