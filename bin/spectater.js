@@ -92,6 +92,7 @@ const nextSteps = {
   stopped: 'The review server is not running. Ask the reviewer before running open again.',
   listener_active: 'Another wait is running. Use --takeover only if that listener is gone.',
   listener_replaced: 'Another wait took over this review. Stop waiting.',
+  error: 'Fix the error and check whether the command already took effect before retrying.',
 };
 const exitCodes = { stopped: 3, listener_active: 4, listener_replaced: 5 };
 
@@ -419,6 +420,9 @@ try {
   }
 } catch (error) {
   process.stderr.write(`spectater: ${error.message}\n`);
-  if (json) process.stdout.write(`${JSON.stringify({ status: 'error', error: error.message })}\n`);
+  if (json)
+    process.stdout.write(
+      `${JSON.stringify({ status: 'error', error: error.message, next_step: nextSteps.error })}\n`,
+    );
   process.exitCode = 1;
 }

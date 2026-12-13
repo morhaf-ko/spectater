@@ -238,6 +238,11 @@ The system SHALL print exactly one JSON object on stdout for each agent command,
 - **WHEN** wait returns because the reviewer approved the review
 - **THEN** stdout holds `status` approved, exit code 0, and a next step that accepts the artifacts as written without authorizing merge or deployment
 
+#### Scenario: Failed command
+
+- **WHEN** an agent command that prints JSON fails, for example on an invalid option value
+- **THEN** stdout holds `status` error, the `error` message and a next step to fix the error and check whether the command already took effect before retrying, with exit code 1
+
 ### Requirement: Single feedback listener
 
 The system SHALL allow one waiting listener per review. A second wait MUST fail with `listener_active` unless it requests takeover, in which case the previous listener MUST return `listener_replaced`.
