@@ -50,6 +50,9 @@
     "@fission-ai/openspec": "1.17.0",
     "@playwright/test": "1.65.0"
   },
+  "overrides": {
+    "cross-spawn": "7.1.2"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/morhaf-ko/spectater.git"
